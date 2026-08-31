@@ -1,0 +1,29 @@
+{
+  "wine_rows": 178,
+  "wine_variables": 13,
+  "missing_values": 0,
+  "pca_components_for_80pct": 5,
+  "pca_cumulative_variance": 0.8016229275554787,
+  "bartlett_chi_square": 1317.1808094724367,
+  "bartlett_df": 78,
+  "bartlett_p_value": 2.4686170324261185e-224,
+  "kmo_overall": 0.7786821205606519,
+  "rows_with_any_abs_z_gt_3": 10,
+  "selected_k": 3,
+  "selected_k_silhouette": 0.3690763194699229,
+  "kmeans_cluster_sizes": [
+    65,
+    51,
+    62
+  ],
+  "ward_silhouette": 0.34679305595565335,
+  "ward_cluster_sizes": [
+    55,
+    58,
+    65
+  ],
+  "adjusted_rand_kmeans_vs_ward": 0.8265758418930123,
+  "kmeans_stability_mean_ari_100_seeds": 0.995139536657955,
+  "kmeans_stability_min_ari_100_seeds": 0.9819982839183516,
+  "applied_q9_raw_vs_scaled_ari": 0.3680405626883569
+}

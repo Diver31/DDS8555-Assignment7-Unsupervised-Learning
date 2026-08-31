@@ -1,0 +1,3 @@
+Analysis,Clusters,Approx. Cut Height,Silhouette,Cluster Sizes
+Unscaled complete linkage,3,135.73648730736085,0.5319024108339818,"16, 14, 20"
+Scaled complete linkage,3,4.455083456591353,0.36924314190439733,"31, 11, 8"

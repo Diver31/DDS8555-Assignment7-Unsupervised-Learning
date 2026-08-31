@@ -1,0 +1,11 @@
+Variable_1,Variable_2,Correlation
+Total_Phenols,Flavanoids,0.8645635000951147
+Flavanoids,OD280,0.787193901866951
+Total_Phenols,OD280,0.6999493647911861
+Flavanoids,Proanthocyanins,0.6526917686075153
+Alcohol,Proline,0.6437200371782134
+Total_Phenols,Proanthocyanins,0.6124130837800363
+Hue,OD280,0.5654682931826589
+Malic_Acid,Hue,-0.5612956886649447
+Alcohol,Color_Intensity,0.546364195083705
+Flavanoids,Hue,0.5434785664899897
